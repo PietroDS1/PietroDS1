@@ -21,13 +21,9 @@ Here are some ideas to get you started:
 * LinkedIn: 
 [linkedin.com/in/pietro-danton](https://www.linkedin.com/in/pietro-danton-580573207/)
 ## Summary
-Hello, my name is Pietro and yes, my favorite number is 3.14. I have always had a desire to help others, 
-and that led me to pursue a career in technology, which I believe is the best part of me. Video games 
-have played a significant role in my life, and as I grew older, my passion for them has only grown 
-stronger. They helped me overcome depression and find happiness. This personal background has 
-fueled my ambition to improve the lives of people who have experienced similar challenges, which is 
-why I became a programmer. Today, I can proudly say that the products and applications I develop have 
-the potential to fulfill my dream of transforming lives.
+Hello, my name is Pietro, I have a degree in Digital Game Design and am currently a college student majoring in Computer Science. I started working in the tech industry at age 18, having already worked as a Game Developer, Data Analyst, and Full-Stack Developer. 
+I am proficient in Unity, Scrum, Spring Boot, HTML5, CSS3, JavaScript, MySQL, Bootstrap, Angular, Phaser, and Unreal. I also have strong skills in solving complex problems and working in a team.
+I am excited to contribute my experience, add value to the team, and gain new knowledge from others.
 
 ## Education
 * Bachelor of Technology, Jogos Digitais (Digital Games), Universidade Cruzeiro do Sul
