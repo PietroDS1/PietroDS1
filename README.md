@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 [linkedin.com/in/pietro-danton](https://www.linkedin.com/in/pietro-danton-580573207/)
 ## Summary
 Hello, my name is Pietro, I have a degree in Digital Game Design and am currently a college student majoring in Computer Science. I started working in the tech industry at age 18, having already worked as a Game Developer, Data Analyst, and Full-Stack Developer. 
-I am proficient in Unity, Scrum, Spring Boot, HTML5, CSS3, JavaScript, MySQL, Bootstrap, Angular, Phaser, and Unreal. I also have strong skills in solving complex problems and working in a team.
+I am proficient in Unity, Scrum, Spring Boot, HTML5, CSS3, JavaScript, MySQL, Bootstrap, Angular, React, Phaser, and Unreal. I also have strong skills in solving complex problems and working in a team.
 I am excited to contribute my experience, add value to the team, and gain new knowledge from others.
 
 ## Education
